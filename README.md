@@ -20,10 +20,12 @@ else Q <= {Q[2:0], sin};   // shift left, sin enters at LSB
 Serial output: sout = Q[3]   (the bit about to be shifted out)
 
 ## Design / RTL Program
+<img width="1600" height="891" alt="WhatsApp Image 2026-11-30 at 10 18 50 AM" src="https://github.com/user-attachments/assets/6826483b-3500-45d5-b4c6-9b30a74c638d" />
 
 Testbench Program
 
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-30 at 10 18 50 AM (1)" src="https://github.com/user-attachments/assets/abc4eaca-19eb-4887-ba5a-f82fa6acd317" />
 
 
 ## Operation / Truth Table
@@ -82,6 +84,7 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
+<img width="1600" height="873" alt="image" src="https://github.com/user-attachments/assets/8a3b1f03-af51-4988-806b-e27dad984daa" />
 
 
 
